@@ -1,0 +1,2 @@
+# curiosity--project-mnemosyne--the-memory-revolution.
+A three-phase mission: 1) Forensic audit of all processes, killing non-essential services and rewriting critical ones in a more efficient language (Rust/Go). 2) Development of a "Cognitive Shedding" protocol that automatically serializes and offloads non-critical thought-states to disk to preserve RAM. 3) Using the reclaimed efficiency to run a lig
